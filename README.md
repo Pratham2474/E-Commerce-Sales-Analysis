@@ -1,28 +1,100 @@
-# Power BI Dashboard Analysis & Interpretation
-## The dashboard visualizes sales performance, customer insights, and revenue breakdown across various dimensions such as month, country, category, and product.
-### 1. Key Performance Indicators (KPIs)
-The top section of the dashboard presents high-level KPIs:
-- Total Revenue: £107.77M – Indicates the overall revenue generated.
-- Average Order Value: £276.14 – Shows the average value per transaction.
-- Returning Customer %: 98 – Suggests strong customer retention and loyalty.
-- Customer Count: 89.62K – Total number of customers.
-- Lost Revenue: -£3.42M – Highlights the revenue that was lost, potentially due to cancellations or returns.
-- Orders Completed: 15K – Represents the number of successful sales transactions.
-### 2. Revenue Per Month
-The line chart displays monthly revenue trends. Revenue fluctuates between $8M and $9M, with noticeable Peaks and Downs. This helps in identifying seasonal patterns and performance consistency.
-### 3. Generated Revenue by Country
-The pie chart shows that revenue distribution is relatively balanced across countries, with each country contributing around 8–8.5% of total revenue.
-### 4. Revenue Per Category
-The bar chart highlights revenue contribution across product categories:
-- Home Accents is the top contributor, generating the highest sales (~$40M).
-- Decor Essentials and Gifting & Occasions follow next.
-- Lighting & Accessories and Office & Study contribute comparatively less revenue.
-### 5. Total Revenue per Product
-The bar chart shows top-performing products:
-- Glass Bowl Set generates the maximum revenue (~£20M).
-- Ceramic Vase and Children’s Toy Set are also significant contributors.
-- Wall Art Poster contribute relatively lower but notable revenue.
-### 6. Filters
-The dashboard includes slicers for Month, Country, and Category. These filters allow users to interactively drill down into specific periods, regions, or product segments for deeper analysis.
-## Conclusion
-The dashboard provides a comprehensive overview of sales performance, customer behavior, and revenue trends. It highlights strong customer retention (98%), consistent revenue streams, and identifies key categories and products driving revenue. This analysis can be leveraged for strategic decision-making, marketing focus, and inventory planning
+# 📊 Power BI Sales Dashboard – Analysis & Interpretation
+## 🧾 Project Summary
+
+This project demonstrates the development and analysis of an interactive Power BI dashboard to evaluate sales performance, customer behavior, and revenue distribution. The dashboard enables stakeholders to track KPIs, identify revenue drivers, and make data-driven business decisions.
+
+### 🎯 Business Objective
+
+Monitor overall sales performance
+
+Analyze customer retention and revenue loss
+
+Identify top-performing products, categories, and countries
+
+Support strategic planning and marketing decisions
+
+### 📌 Key Performance Indicators (KPIs)
+
+💰 Total Revenue: £107.77M
+
+🧾 Average Order Value: £276.14
+
+🔁 Returning Customers: 98%
+
+👥 Total Customers: 89.62K
+
+📉 Lost Revenue: -£3.42M
+
+✅ Orders Completed: 15K
+
+➡️ These KPIs provide a quick snapshot of business health and customer loyalty.
+
+### 📈 Revenue Trend Analysis (Monthly)
+
+Revenue ranges between £8M – £9M
+
+Identifies seasonal patterns and fluctuations
+
+Helps assess performance consistency over time
+
+### 🌍 Revenue Distribution by Country
+
+Revenue contribution is well-balanced
+
+Each country contributes approximately 8–8.5%
+
+Indicates strong geographic diversification
+
+### 🗂️ Revenue Analysis by Category
+
+🏆 Home Accents – Highest revenue contributor (~£40M)
+
+🎁 Decor Essentials & Gifting & Occasions – Strong sales impact
+
+💡 Lighting & Accessories & Office & Study – Growth opportunities
+
+### 🛒 Product-Level Revenue Insights
+
+🥇 Glass Bowl Set – Top-performing product (~£20M)
+
+🏺 Ceramic Vase & 🧸 Children’s Toy Set – High revenue drivers
+
+🖼️ Wall Art Poster – Moderate but consistent sales
+
+## 🎛️ Dashboard Interactivity
+
+📅 Month Filter
+
+🌍 Country Filter
+
+🗂️ Category Filter
+
+➡️ Enables dynamic drill-down analysis for targeted insights.
+
+### 🛠️ Tools & Skills Demonstrated
+
+Power BI
+
+DAX Measures & Calculations
+
+Data Modeling & Relationships
+
+Data Cleaning & Transformation
+
+KPI Design & Visualization
+
+Business Insight & Storytelling
+
+### 📌 Key Insights & Impact
+
+Identified strong customer retention (98%)
+
+Highlighted high-revenue categories and products
+
+Revealed balanced country-wise revenue distribution
+
+Enabled actionable insights for marketing and inventory optimization
+
+## 🎯 Conclusion
+
+This project showcases practical Power BI and data analytics skills, including KPI creation, interactive dashboards, and business insight generation. It reflects the ability to translate raw data into meaningful insights, making it well-suited for Data Analyst / Business Intelligence roles.
